@@ -26,7 +26,7 @@ Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Begin
     - d. Scroll up one "page" at a time
 3. Search within `less` for the term "Dog". Can you find the line that contains it?
     - **BONUS:** Can you run a case-insensitive search? The poem contains both "dog" and "Dog" on separate lines.
-4. Now it's time to do some research! Find the option to tell less to open with line numbers displayed. Open `poem.txt` this way
+4. Now it's time to do some research! Find the option to tell `less` to open with line numbers displayed. Open `poem.txt` this way.
 5. Then find the "command" you can type into less to go to exactly 50% of the way through the file.
 6. Use a command to find the number of words in `poem.txt`
 7. Run a command to print out the first 4 lines of `poem.txt`
@@ -40,6 +40,8 @@ Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Begin
 4. Run a command to print out the lines in `purchases.txt`, sorted by the price (the final column) in the dataset in REVERSE order (highest price to lowest price)
 
 ## What I Did
+
+### Part 1
 
 **1. Use a command to print out the entire contents of the `poem.txt` file. Use an option so that the output also includes line numbers.**
 <p>
@@ -91,7 +93,27 @@ I used `man less` to consult the manual page, where I learned that the `-I` opti
 <br />
 <br />
 
-**4.**
+**4. Now it's time to do some research! Find the option to tell `less` to open with line numbers displayed. Open `poem.txt` this way.**
+<p>
+<img src="https://i.imgur.com/OyloXkZ.png" height="100%" width="100%"/>
+</p>
+
+I used `man less` to access the manual page for the `less` command and searched for the option that displays line numbers. After finding that `-N` displays a line number at the beginning of each line, I used `less -N poem.txt` to open the file with line numbers displayed, as shown in the terminal's title bar at the top of the screenshot.
+
+<br />
+<br />
+
+**5. Then find the "command" you can type into `less` to go to exactly 50% of the way through the file.**
+<p>
+<img src="https://i.imgur.com/HtxIPIH.png" height="100%" width="100%"/>
+</p>
+
+I found this task a bit more challenging and used a combination of the `less` man page and Google to figure out how to accomplish it. After doing some research, I used `less -N poem.txt`, as shown in the terminal's title bar, to display the contents of the file with line numbers so I could identify which line I was taken to. I learned that typing a number followed by either `%` or `p` while viewing a file in less navigates to that percentage of the way through the file. I then typed `50%`, which took me to line 68.
+
+<br />
+<br />
+
+**6. Use a command to find the number of words in `poem.txt`**
 <p>
 <img src="" height="100%" width="100%"/>
 </p>
