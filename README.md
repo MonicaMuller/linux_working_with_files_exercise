@@ -41,7 +41,47 @@ Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Begin
 
 ## What I Did
 
-**1.**
+**1. Use a command to print out the entire contents of the `poem.txt` file. Use an option so that the output also includes line numbers.**
+<p>
+<img src="https://i.imgur.com/vMhqaNZ.png" height="100%" width="100%"/>
+</p>
+
+I used `man cat` to consult the manual page for the `cat` command, where I learned that the `-n` option numbers all output lines. I then used `cat -n poem.txt` to display the entire contents of the file in the terminal with line numbers.
+
+<br />
+<br />
+
+
+**2. That is a headache to read all at once! Read `poem.txt` using `less` instead.**
+<p>
+<img src="https://i.imgur.com/cyLYMaI.png" height="100%" width="100%"/>
+</p>
+
+I used `less poem.txt` to view the contents of the file one screen at a time, allowing me to navigate through the text in parts rather than displaying the entire file at once.
+
+I then practiced navigating through the file using the following keyboard shortcuts:
+
+| Task | Keyboard Shortcuts |
+| --- | --- |
+| 2a. Scroll down one line at a time | `Down Arrow` or `j` |
+| 2b. Scroll up one line at a time | `Up Arrow` or `k` |
+| 2c. Scroll down one page at a time | `Page Down`, `Space`, or `f` |
+| 2d. Scroll up one page at a time | `Page Up` or `b` |
+
+<br />
+<br />
+
+**3.**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+
+
+<br />
+<br />
+
+**4.**
 <p>
 <img src="" height="100%" width="100%"/>
 </p>
