@@ -76,7 +76,7 @@ I then practiced navigating through the file using the following keyboard shortc
 <img src="https://i.imgur.com/DvGGRin.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I pressed `/` while viewing `poem.txt` in `less`, typed `Dog`, and pressed `Enter` to search for the term. Since the search was case-sensitive, it matched the capitalized instance of `Dog` and highlighted it in the text.
 
 **BONUS: Perform a case-insensitive search to find both "dog" and "Dog".**
 <p>
@@ -86,7 +86,7 @@ Lorem ipsum
 <img src="https://i.imgur.com/lGZLn7Z.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I used `man less` to consult the manual page, where I learned that the `-I` option makes searches case-insensitive. This option can be specified when initially executing the `less` command or toggled by typing `-I` while already viewing the contents of a file. I used the latter method and searched for `Dog` again, allowing me to find both the lowercase instance of `dog` and the capitalized instance of `Dog`.
 
 <br />
 <br />
