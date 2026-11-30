@@ -115,6 +115,69 @@ I found this task a bit more challenging and used a combination of the `less` ma
 
 **6. Use a command to find the number of words in `poem.txt`**
 <p>
+<img src="https://i.imgur.com/nPQSOpy.png" height="100%" width="100%"/>
+</p>
+
+I used `wc -w poem.txt` to count the number of words in the file. The `-w` option tells the `wc` command to display only the word count. The output confirmed that `poem.txt` contained 839 words.
+
+<br />
+<br />
+
+**7. Run a command to print out the first 4 lines of `poem.txt`**
+<p>
+<img src="https://i.imgur.com/c9bsplZ.png" height="100%" width="100%"/>
+</p>
+
+I used `head -4 poem.txt` to display the first four lines of the file. By specifying `-4`, I was able to override the default behavior of the `head` command, which displays the first ten lines.
+
+<br />
+<br />
+
+**8. Run a command to print out the last 8 lines of `poem.txt`**
+<p>
+<img src="https://i.imgur.com/PK9S6Bl.png" height="100%" width="100%"/>
+</p>
+
+I used `tail -8 poem.txt` to display the last eight lines of the file. Similar to `head`, the `tail` command displays ten lines by default, but specifying `-8` allowed me to display only the last eight lines.
+
+<br />
+<br />
+
+
+### Part 2
+
+**1. Run a command to print out the lines in `purchases.txt` in reverse order (last line printed first)**
+<p>
+<img src="https://i.imgur.com/f7eqb2f.png" height="100%" width="100%"/>
+</p>
+
+I first used `cat purchases.txt` to display the contents of the file in their original order so I would have a reference for comparison. I then used `tac purchases.txt` to display the lines in reverse order and compared the two outputs to confirm that the command worked as expected.
+
+<br />
+<br />
+
+**2. Run a command to print out the lines in `purchases.txt`, sorted alphabetically.**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
+
+<br />
+<br />
+
+**3. Run a command to count the number of lines in `purchases.txt`**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
+
+<br />
+<br />
+
+**4. Run a command to print out the lines in `purchases.txt`, sorted by the price (the final column) in the dataset in REVERSE order (highest price to lowest price)**
+<p>
 <img src="" height="100%" width="100%"/>
 </p>
 
