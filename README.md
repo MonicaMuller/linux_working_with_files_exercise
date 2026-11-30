@@ -1,1 +1,56 @@
-# linux_working_with_files_exercise
+<p align="center">
+<img src="https://i.imgur.com/IaocaW1.png" height="40%" width="60%" alt="Linux"/>
+</p>
+
+# Linux Exercise: Working with Files
+
+In this exercise, I...
+
+Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Beginner to Power User**, for providing both the exercise and the knowledge needed to complete it.
+<br />
+
+## The Commands
+
+- `` — 
+  - `` — 
+
+## The Exercise
+
+### Part 1
+
+1. Use a command to print out the entire contents of the `poem.txt` file. Use an option so that the output also includes line numbers.
+2. That is a headache to read all at once! Read poem.txt using `less` instead.
+    - a. Scroll down one line at a time
+    - b. Scroll up one line at a time
+    - c. Scroll down one "page" at a time
+    - d. Scroll up one "page" at a time
+4. Search within `less` for the term "Dog". Can you find the line that contains it?
+    - **BONUS:** Can you run a case-insensitive search? The poem contains both "dog" and "Dog" on separate lines.
+5. Now it's time to do some research! Find the option to tell less to open with line numbers displayed. Open `poem.txt` this way
+6. Then find the "command" you can type into less to go to exactly 50% of the way through the file.
+7. Use a command to find the number of words in `poem.txt`
+8. Run a command to print out the first 4 lines of `poem.txt`
+9. Run a command to print out the last 8 lines of `poem.txt`
+
+### Part 2
+
+1. Run a command to print out the lines in `purchases.txt` in reverse order (last line printed first)
+2. Run a command to print out the lines in `purchases.txt`, sorted alphabetically.
+3. Run a command to count the number of lines in `purchases.txt`
+4. Run a command to print out the lines in `purchases.txt`, sorted by the price (the final column) in the dataset in REVERSE order (highest price to lowest price)
+
+## What I Did
+
+**1.**
+<p>
+<img src="" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
+
+<br />
+<br />
+
+<p>
+✨ Lorem ipsum
+</p>
