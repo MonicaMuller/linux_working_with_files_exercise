@@ -24,13 +24,13 @@ Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Begin
     - b. Scroll up one line at a time
     - c. Scroll down one "page" at a time
     - d. Scroll up one "page" at a time
-4. Search within `less` for the term "Dog". Can you find the line that contains it?
+3. Search within `less` for the term "Dog". Can you find the line that contains it?
     - **BONUS:** Can you run a case-insensitive search? The poem contains both "dog" and "Dog" on separate lines.
-5. Now it's time to do some research! Find the option to tell less to open with line numbers displayed. Open `poem.txt` this way
-6. Then find the "command" you can type into less to go to exactly 50% of the way through the file.
-7. Use a command to find the number of words in `poem.txt`
-8. Run a command to print out the first 4 lines of `poem.txt`
-9. Run a command to print out the last 8 lines of `poem.txt`
+4. Now it's time to do some research! Find the option to tell less to open with line numbers displayed. Open `poem.txt` this way
+5. Then find the "command" you can type into less to go to exactly 50% of the way through the file.
+6. Use a command to find the number of words in `poem.txt`
+7. Run a command to print out the first 4 lines of `poem.txt`
+8. Run a command to print out the last 8 lines of `poem.txt`
 
 ### Part 2
 
@@ -71,12 +71,22 @@ I then practiced navigating through the file using the following keyboard shortc
 <br />
 <br />
 
-**3.**
+**3. Search within `less` for the term "Dog". Can you find the line that contains it?**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/DvGGRin.png" height="100%" width="100%"/>
 </p>
 
+Lorem ipsum
 
+**BONUS: Perform a case-insensitive search to find both "dog" and "Dog".**
+<p>
+<img src="https://i.imgur.com/x9U46Tx.png" height="100%" width="100%"/>
+</p>
+<p>
+<img src="https://i.imgur.com/lGZLn7Z.png" height="100%" width="100%"/>
+</p>
+
+Lorem ipsum
 
 <br />
 <br />
