@@ -4,15 +4,42 @@
 
 # Linux Exercise: Working with Files
 
-In this exercise, I...
+In this exercise, I viewed, navigated, searched, counted, and sorted file contents from the Linux command line while strengthening my ability to use command options, keyboard shortcuts, and manual pages to find solutions.
 
 Credit to Colt Steele’s Udemy course, **The Linux Command Line Bootcamp: Beginner to Power User**, for providing both the exercise and the knowledge needed to complete it.
 <br />
 
-## The Commands
+## Commands, Options, & Keyboard Shortcuts
 
-- `` — 
-  - `` — 
+- `cat` — Displays the contents of a file.
+  - `-n` — Numbers all output lines.
+- `less` — Displays the contents of a file one screen at a time and allows for interactive navigation and searching.
+  - `-I` — Makes searches case-insensitive, regardless of the capitalization of the search term.
+  - `-N` — Displays a line number at the beginning of each line.
+- `wc` — Counts lines, words, and bytes.
+  - `-w` — Displays the word count.
+  - `-l` — Displays the line count.
+- `head` — Displays the first 10 lines of a file by default.
+  - `-<number>` — Specifies the number of lines to display from the beginning of the file.
+- `tail` — Displays the last 10 lines of a file by default.
+  - `-<number>` — Specifies the number of lines to display from the end of the file.
+- `tac` — Displays the lines of a file in reverse order.
+- `sort` — Sorts lines of text without modifying the original file by default.
+  - `-n` — Sorts numerically rather than lexicographically.
+  - `-r` — Reverses the sorting order.
+  - `-k<number>` — Specifies the field at which the sorting key begins.
+- `man` — Displays the manual page for a command.
+
+### Interactive Commands & Keyboard Shortcuts in `less`
+
+- `Down Arrow` or `j` — Scrolls down one line.
+- `Up Arrow` or `k` — Scrolls up one line.
+- `Page Down`, `Space`, or `f` — Scrolls down one page.
+- `Page Up` or `b` — Scrolls up one page.
+- `/` — Initiates a forward search.
+- `-I` — Toggles case-insensitive searching while viewing a file.
+- `<number>%` or `<number>p` — Navigates to a specified percentage of the way through a file.
+- `q` — Exits `less`.
 
 ## The Exercise
 
@@ -158,34 +185,34 @@ I first used `cat purchases.txt` to display the contents of the file in their or
 
 **2. Run a command to print out the lines in `purchases.txt`, sorted alphabetically.**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/sbqKaqV.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I used `sort purchases.txt` to display the lines of the file in alphabetical order. The command sorted the output without modifying the original contents of the file.
 
 <br />
 <br />
 
 **3. Run a command to count the number of lines in `purchases.txt`**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/jLNlHLO.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+I used `wc -l purchases.txt` to count the number of lines in the file. The `-l` option tells the `wc` command to display the line count. The output confirmed that `purchases.txt` contained seven lines.
 
 <br />
 <br />
 
 **4. Run a command to print out the lines in `purchases.txt`, sorted by the price (the final column) in the dataset in REVERSE order (highest price to lowest price)**
 <p>
-<img src="" height="100%" width="100%"/>
+<img src="https://i.imgur.com/4QrSNJc.png" height="100%" width="100%"/>
 </p>
 
-Lorem ipsum
+On my first attempt (not shown in the screenshot), I used `sort -rk3 purchases.txt` but forgot to include the `-n` option, which resulted in the prices being sorted as text rather than numerically. After revisiting the manual page using `man sort`, I realized what I had overlooked and successfully completed the task using `sort -nrk3 purchases.txt`. The `-n` option sorts numerically, `-r` reverses the sorting order, and `-k3` specifies the third column as the starting point for sorting. As shown in the screenshot, the prices were successfully sorted from highest to lowest.
 
 <br />
 <br />
 
 <p>
-✨ Lorem ipsum
+✨ Of all the Linux exercises I've completed so far, this one was definitely the most challenging. Between remembering the various commands and their options and learning how to navigate and perform tasks within `less`, there was a lot to take in. I relied on both man pages and Google to figure out how to accomplish tasks that hadn't been covered in the course. While the course provides a great foundation, I think learning how to build on that knowledge and independently find solutions is just as important. I'm glad this exercise helped me to strengthen that skill.
 </p>
