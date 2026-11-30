@@ -125,7 +125,7 @@ I used `man less` to consult the manual page, where I learned that the `-I` opti
 <img src="https://i.imgur.com/OyloXkZ.png" height="100%" width="100%"/>
 </p>
 
-I used `man less` to access the manual page for the `less` command and searched for the option that displays line numbers. After finding that `-N` displays a line number at the beginning of each line, I used `less -N poem.txt` to open the file with line numbers displayed, as shown in the terminal's title bar at the top of the screenshot.
+I used `man less` to access the manual page for the `less` command and searched for the option that displays line numbers. After finding that `-N` displays a line number at the beginning of each line, I used `less -N poem.txt` to open the file with line numbers displayed. The command I used can be seen in the terminal's title bar at the top of the screenshot.
 
 <br />
 <br />
@@ -135,7 +135,7 @@ I used `man less` to access the manual page for the `less` command and searched 
 <img src="https://i.imgur.com/HtxIPIH.png" height="100%" width="100%"/>
 </p>
 
-I found this task a bit more challenging and used a combination of the `less` man page and Google to figure out how to accomplish it. After doing some research, I used `less -N poem.txt`, as shown in the terminal's title bar, to display the contents of the file with line numbers so I could identify which line I was taken to. I learned that typing a number followed by either `%` or `p` while viewing a file in less navigates to that percentage of the way through the file. I then typed `50%`, which took me to line 68.
+I found this task a bit more challenging and used a combination of the `less` man page and Google to figure out how to accomplish it. After doing some research, I used `less -N poem.txt` (as shown in the terminal's title bar) to display the contents of the file with line numbers so I could identify which line I was taken to. I learned that typing a number followed by either `%` or `p` while viewing a file in `less` navigates to that percentage of the way through the file. I then typed `50%`, which took me to line 68.
 
 <br />
 <br />
@@ -213,6 +213,4 @@ On my first attempt (not shown in the screenshot), I used `sort -rk3 purchases.t
 <br />
 <br />
 
-<p>
 ✨ Of all the Linux exercises I've completed so far, this one was definitely the most challenging. Between remembering the various commands and their options and learning how to navigate and perform tasks within `less`, there was a lot to take in. I relied on both man pages and Google to figure out how to accomplish tasks that hadn't been covered in the course. While the course provides a great foundation, I think learning how to build on that knowledge and independently find solutions is just as important. I'm glad this exercise helped me to strengthen that skill.
-</p>
